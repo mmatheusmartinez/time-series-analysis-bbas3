@@ -1,0 +1,4 @@
+Series,ADF stat,ADF p,ADF H0 rej.,KPSS stat,KPSS p,KPSS H0 acc.,Conclusion
+Level (price),-0.8842,0.7931,✗ non-stationary,3.7927,0.01,✗ non-stationary,I(1) — needs differencing
+1st Difference,-7.6734,0.0,✔ stationary,0.2398,0.1,✔ stationary,I(0) — stationary
+Log Return,-9.0651,0.0,✔ stationary,0.251,0.1,✔ stationary,I(0) — stationary
