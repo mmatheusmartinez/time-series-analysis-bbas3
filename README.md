@@ -145,18 +145,14 @@ python run.py --no-cache         # force yfinance re-download
 - Hyndman, R. J.; Athanasopoulos, G. — [Forecasting: Principles and Practice (3rd ed.)](https://otexts.com/fpp3/)
 - Box, G. E. P.; Jenkins, G. M. — *Time Series Analysis: Forecasting and Control*
 - statsmodels documentation — [statsmodels.org](https://www.statsmodels.org)
-- Lima, F. G. — *Time Series — MBA Data Science & Analytics*, USP ESALQ (2026)
 
 ---
 
 ## Author
 
-**Mart Sousa** · Senior Data Scientist  
-MBA Data Science & Analytics — USP ESALQ  
-Analiza Solutions
+**Matheus Martinez** · Senior Data Scientist  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mart%20Sousa-0077B5?logo=linkedin)](https://linkedin.com/in/SEU_PERFIL)
-[![GitHub](https://img.shields.io/badge/GitHub-SEU_USER-181717?logo=github)](https://github.com/SEU_USER)
+[![LinkedIn](www.linkedin.com/in/mmatheusmartinez/)](www.linkedin.com/in/mmatheusmartinez/)
 
 ---
 
